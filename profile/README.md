@@ -16,10 +16,9 @@ same computer, so what it did last time is still there next time.
 
 ### Two ways to use it
 
-| | |
-|---|---|
-| **Your agent** | Run the loop yourself, with any model or framework. Shoal serves the computer’s tools over MCP. |
-| **Shoal’s agent** | Shoal runs the loop on the computer with your model key. It wakes on mail, calls and schedules, and reports back. |
+- **Your agent.** Run the loop yourself, with any model or framework. Shoal serves the computer’s tools over MCP.
+- **Shoal’s agent.** Shoal runs the loop on the computer with your model key. It wakes on mail, calls and schedules, and
+  reports back.
 
 ### Start in a few lines
 
